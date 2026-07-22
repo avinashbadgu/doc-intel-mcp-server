@@ -1,0 +1,16 @@
+[project]
+name = "doc-intel-mcp-server"
+version = "0.1.0"
+description = "MCP server exposing the doc-intel-agent extraction pipeline to AI agents - tools, resources, and prompts with confidence envelopes that survive the protocol boundary."
+requires-python = ">=3.12"
+dependencies = [
+    "mcp>=1.28",
+    "doc-intel-agent @ git+https://github.com/avinashbadgu/doc-intel-agent.git",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["mcp_server*"]
